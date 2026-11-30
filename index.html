@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <title>brksbkr</title>
   <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <style>
@@ -40,9 +42,23 @@
       text-decoration: underline;
     }
 
+    .social-links {
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 20px 0;
+}
+
     .social-link {
-      color: #ffffff;
-    }
+      color: #eee;
+      font-size: 1.6rem;
+      transition: color 0.2s ease;
+}
+
+    .social-link:hover {
+      color: #F96435;
+}
 
     .resume-link {
       color: #F96435;
@@ -119,7 +135,7 @@
       <span class="bio-label">location:</span> oklahoma<br>
       <span class="bio-label">role:</span> gis analyst<br>
       <span class="bio-label">education:</span> nsu - b.a. geography (2023), ou - m.s. applied computing (august 2026)<br>
-      <span class="bio-label">skills:</span> python, sql, javascript, typescript, arcypy, arcgis pro, arcgis online, arcgis enterprise/server, rest services, qgis, git <br>
+      <span class="bio-label">skills:</span> python, sql, javascript, typescript, arcpy, arcgis pro, arcgis online, arcgis enterprise/server, rest services, qgis, git <br>
       <span class="bio-label">interests:</span> system design, automation, ci/cd, cli tools, api development, system integration, computer networking, linux, web dev
     </p>
   </div>
@@ -133,18 +149,29 @@
 
   <hr>
 
-  <p>
+  <div class="social-links">
     <a class="social-link"
        href="https://github.com/brksbkr"
        target="_blank"
-       rel="noopener noreferrer">GitHub</a> |
+       rel="noopener noreferrer"
+       aria-label="GitHub">
+      <i class="fa-brands fa-github"></i>
+    </a>
+
     <a class="social-link"
        href="https://www.linkedin.com/in/brooks-booker/"
        target="_blank"
-       rel="noopener noreferrer">LinkedIn</a> |
+       rel="noopener noreferrer"
+       aria-label="LinkedIn">
+      <i class="fa-brands fa-linkedin"></i>
+    </a>
+
     <a class="social-link"
-       href="mailto:brksbkr@proton.me">Email</a>
-  </p>
+       href="mailto:brksbkr@proton.me"
+       aria-label="Email">
+      <i class="fa-solid fa-envelope"></i>
+    </a>
+  </div>
 
   <div class="footer-logo">
     <img src="rocket.png" alt="Logo">
